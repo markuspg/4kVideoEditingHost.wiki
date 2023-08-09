@@ -22,11 +22,11 @@ The prices are as of 10th of August 2023. Minor differences which could easily b
 
 .Displays
 |===
-|Manufacturer | Model | Size | Resolution | Pixel Density | Colours | Brightness | Color Space
-|Apple | iMac | 24" | 4.5K (4.480 x 2.520) | 218 ppi | 1 billion colours | 500 Nits | P3
+|Manufacturer | Model | Size | Resolution | Pixel Density | Colours | Brightness | Color Space | Price
+|Apple | iMac | 24" | 4.5K (4.480 x 2.520) | 218 ppi | 1 billion colours | 500 Nits | P3 | from € 1.549,-
 |===
 
 == Todos
 
 * How many external displays does each system support (e.g. MacBook Air supports only one while the Mac Studio supports 4x6K+1x4K)
-* Add _Apple Studio Display_ to _Displays_ section and a few models from competitors (e.g. BenQ, DELL, EIZO)
+* Add _Apple Studio Display_ to _Displays_ section and a few models from competitors (e.g. _BenQ_, _DELL_, _EIZO_)
