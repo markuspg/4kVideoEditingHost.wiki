@@ -1,0 +1,15 @@
+== Preface
+
+This page is written in AsciiDoc (https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference[quick reference]).
+
+== Hosts
+
+The prices are as of 10th of August 2023. Minor differences which could easily be overlooked are in *bold*.
+
+.Hosts
+|===
+|Name | CPU | GPU | RAM | Storage | Connectivity | Price (Base) | Price (32 GB RAM, 1 TB SSD)
+|Mac Mini | M2 8-Core | 10-Core | 8 GB (16 GB € 230,- / *24* GB € 460,-) | 256 GB (512 GB € 230,- / 1 TB € 460,-) | 2 Thunderbolt 4, 2 USB-A, HDMI, Gigabit Ethernet, Headphones | € 699,- | € 1.619,-
+|Mac Mini | M2 8-Core | 10-Core | 8 GB (16 GB € 230,- / *24* GB € 460,-) | 512 GB (1 TB € 460,-) | 2 Thunderbolt 4, 2 USB-A, HDMI, Gigabit Ethernet, Headphones | € 929,- | € 1.619,-
+|Mac Mini | M2 10-Core | 16-Core | 16 GB (32 GB € 460,-) | 512 GB (1 TB € 460,-) | *4* Thunderbolt 4, 2 USB-A, HDMI, Gigabit Ethernet, Headphones | € 1.549,- | € 2.239,-
+|===
