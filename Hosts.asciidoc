@@ -15,6 +15,7 @@ The prices are as of 10th of August 2023. Minor differences which could easily b
 |iMac | M1 8-Core | 7-Core | 8 GB (*16* GB € 230,-) | 256 GB (512 GB € 230,- / 1 TB € 460,-) | 2 Thunderbolt / USB 4 | € 1.549,- | € 2.239,-
 |iMac | M1 8-Core | 8-Core | 8 GB (*16* GB € 230,-) | 256 GB (512 GB € 230,- / 1 TB € 460,-) | 2 Thunderbolt / USB 4 | € 1.779,- | € 2.469,-
 |iMac | M1 8-Core | 8-Core | 8 GB (*16* GB € 230,-) | 512 GB (1 TB € 230,-) | *4* Thunderbolt / USB 4 | € 2.009,- | € 2.469,-
+|Mac Studio | M2 Max | 12-Core | 30-Core | 32 GB | 512 GB (1 TB € 230,-) | *4* Thunderbolt / USB 4, 2 USB-A, HDMI, *10 Gbit* Ethernet, Headphones| 2.399,- | € 2.629,-
 |===
 
 == Displays
