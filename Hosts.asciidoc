@@ -36,8 +36,5 @@ The prices are as of 10th of August 2023. Minor differences which could easily b
 
 == Todos
 
-* How many external displays does each system support (e.g. MacBook Air supports only one while the Mac Studio supports 4x6K+1x4K)
-* Add _Apple Studio Display_ to _Displays_ section and a few models from competitors (e.g. _BenQ_, _DELL_, _EIZO_)
 * Some (base) models have limited SSD speed (due to slower/less NAND chips as far as I know) in the lower storage options - this should be pointed out
-* Add a few comparable Windows/x86 host options
 * Will we be forced to use different video editing softwares on Mac and Windows? Would this affect our workflows?
