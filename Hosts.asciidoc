@@ -30,7 +30,8 @@ The prices are as of 10th of August 2023. Minor differences which could easily b
 |Manufacturer | Model | Size | Resolution | Pixel Density | Colours | Brightness | Color Space | Extras | Price
 |Apple | iMac | 24" | 4.5K (4.480 x 2.520) | 218 ppi | 1 billion colours | 500 Nits | P3 | - |from € 1.549,-
 |Apple | Studio Display | 27" | 5K (5120 x 2880) | 218 ppi | 1 billion colours | 600 Nits | P3 | USB-C / Thunderbolt to host with 96 W charging, 3xUSB-C (10 Gb/s) downstream | 1.599,-
-|EIZO | CS2740 | 27" | 3840 x 2160 | 164 ppi | 1.07 billion | 350 cd/m² | 99% Adobe RGB | USB-C to host with 60 W charging, 2xUSB-A (5 Gb/s) downstream and 2xUSB-A 2.0 | ca. € 1.200,-
+|DELL | UltraSharp U2723QE | 27" | 4K (3840 x 2160) | 163 ppi | 1.07 billion | 400 cd/m² | 100% Rec 709, 100% sRGB, 98% DCI-P3 | USB-C / to host with 90 W charging, 4xUSB-C downstream | € 611,99
+|EIZO | CS2740 | 27" | 4K (3840 x 2160) | 164 ppi | 1.07 billion | 350 cd/m² | 99% Adobe RGB | USB-C to host with 60 W charging, 2xUSB-A (5 Gb/s) downstream and 2xUSB-A 2.0 | ca. € 1.200,-
 |===
 
 == Todos
