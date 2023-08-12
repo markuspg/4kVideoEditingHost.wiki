@@ -27,8 +27,9 @@ The prices are as of 10th of August 2023. Minor differences which could easily b
 
 .Displays
 |===
-|Manufacturer | Model | Size | Resolution | Pixel Density | Colours | Brightness | Color Space | Price
-|Apple | iMac | 24" | 4.5K (4.480 x 2.520) | 218 ppi | 1 billion colours | 500 Nits | P3 | from € 1.549,-
+|Manufacturer | Model | Size | Resolution | Pixel Density | Colours | Brightness | Color Space | Extras | Price
+|Apple | iMac | 24" | 4.5K (4.480 x 2.520) | 218 ppi | 1 billion colours | 500 Nits | P3 | - |from € 1.549,-
+|Apple | Studio Display | 27" | 5K (5120 x 2880) | 218 ppi | 1 billion colours | 600 Nits | P3 | USB-C / Thunderbolt to host with 96W charging, 3xUSB-C (10 Gb/s) downstream | 1.599,-
 |===
 
 == Todos
