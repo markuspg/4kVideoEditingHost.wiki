@@ -34,7 +34,10 @@ The prices are as of 10th of August 2023. Minor differences which could easily b
 |EIZO | CS2740 | 27" | 4K (3840 x 2160) | 164 ppi | 1.07 billion | 350 cd/m² | 99% Adobe RGB | USB-C to host with 60 W charging, 2xUSB-A (5 Gb/s) downstream and 2xUSB-A 2.0 | ca. € 1.200,-
 |===
 
+== Adobe Premiere Pro
+
+_Adobe Premiere Pro_ supports Apple silicon. So there should be no compatibility issues.
+
 == Todos
 
 * Some (base) models have limited SSD speed (due to slower/less NAND chips as far as I know) in the lower storage options - this should be pointed out
-* Will we be forced to use different video editing softwares on Mac and Windows? Would this affect our workflows?
