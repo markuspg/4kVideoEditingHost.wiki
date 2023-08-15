@@ -16,12 +16,14 @@ The prices are as of 10th of August 2023. Minor differences which could easily b
 |iMac | M1 8-Core | 8-Core | 8 GB (*16* GB € 230,-) | 256 GB (512 GB € 230,- / 1 TB € 460,-) | 2 Thunderbolt / USB 4 | 1x6K | € 1.779,- | € 2.469,-
 |iMac | M1 8-Core | 8-Core | 8 GB (*16* GB € 230,-) | 512 GB (1 TB € 230,-) | *4* Thunderbolt / USB 4 | 1x6K | € 2.009,- | € 2.469,-
 |Mac Studio | M2 Max 12-Core | 30-Core | 32 GB | 512 GB (1 TB € 230,-) | *4* Thunderbolt / USB 4, 2 USB-A, HDMI, *10 Gbit* Ethernet, Headphones, *SDXC* | 4x6K + 1x4K | 2.399,- | € 2.629,-
-|x86 (self-configured*) | i5-13600 (6P+8E) | GeForce 3060 | 32 GB (12 GB VRAM) | 1 TB | 1x PCIe x16, 2x PCIe x4, 2x USB-C, 5x USB-A 3.2, 4x USB-A 2.0 | 1xHDMI, 3xDP | € 1.797,- | - 
+|x86 (self-configured1*) | i5-13600 (6P+8E) | GeForce 3060 | 32 GB (12 GB VRAM) | 1 TB | 1x PCIe x16, 2x PCIe x4, 2x USB-C, 5x USB-A 3.2, 4x USB-A 2.0 | 1xHDMI, 3xDP | € 1.797,- | - 
+|x86 (self-configured2*) | i5-13500 (6P+8E) | GeForce 3060 Ti | 32 GB (8 GB VRAM) | 1 TB | 1x PCIe x16, 2x PCIe x4, 2x USB-C, 5x USB-A 3.2, 6x USB-A 2.0 | ? | € 1.298,30 | - 
 |===
 
 *Important*: While *most* Windows/x86 hosts can be upgraded (at least RAM and storage) after the purchase, both RAM and storage are *soldered* on with Apple devices - so after purchase there is *no upgradability* (and no possibility to fix if RAM goes bad or something similar)! That's why I would tend to be rather generous at the time of the purchase, although the update prices are truly terrible (€ 460,- for 32 GB of RAM!!! I paid € 83,- for two reasonable 16 GB DIMMs recently (although DDR4 only)). Furthermore the smallest storage options of the Mac mini again seem to deliver subpar performance only https://www.golem.de/news/apple-m2-und-m2-pro-neues-macbook-pro-ist-mit-kleinster-ssd-merklich-langsamer-2301-171430.html[source (German)]
 
-*self-configured: Intel Core i5-13600, GIGABYTE Z790 AORUS ELITE AX, be quiet! Dark Rock 4, Corsair DIMM 32 GB DDR5-5600, Gainward GeForce RTX 3060 GHOST, SAMSUNG 980 PRO 1 TB, Fractal Design Meshify C Dark Tint TG, be quiet! Dark Power 13 750W, Microsoft Windows 11 Pro OEM
+* self-configured1: Intel Core i5-13600, GIGABYTE Z790 AORUS ELITE AX, be quiet! Dark Rock 4, Corsair DIMM 32 GB DDR5-5600, Gainward GeForce RTX 3060 GHOST, SAMSUNG 980 PRO 1 TB, Fractal Design Meshify C Dark Tint TG, be quiet! Dark Power 13 750W, Microsoft Windows 11 Pro OEM
+* self-configured2: Intel Core i5-13500, GIGABYTE Z790 D DDR4, be quiet! Dark Rock PRO 4, Kingston 32 GB DDR4-3600, RTX 3060 Ti, SAMSUNG 980 PRO 1 TB, be quit! Pure Base 500, be quiet! Pure Power 11 700W, Microsoft Windows 11 Pro OEM
 
 == Displays
 
